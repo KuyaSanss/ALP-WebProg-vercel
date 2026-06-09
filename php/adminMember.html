@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Management - Knowledge Journey</title>
+
+
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/adminJS.js"></script>
+
+
+</head>
+
+<body>
+
+
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container">
+
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Member Management</h1>
+                <p class="page-subtitle">
+                    Manage library members and their information
+                </p>
+            </div>
+
+            <a href="adminMemberAdd.html" style="text-decoration: none;">
+                <button class="btn-primary">
+                    <i class="fa-solid fa-plus"></i>
+                    Add New Member
+                </button>
+            </a>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Member ID</th>
+                        <th>Name</th>
+                        <th>Student ID</th>
+                        <th>Address</th>
+                        <th>Phone</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr id="row-1">
+                        <td class="font-medium text-gray">
+                            MEM001
+                        </td>
+
+                        <td class="font-medium">
+                            Budi Santoso
+                        </td>
+
+                        <td class="text-gray">
+                            5025231001
+                        </td>
+
+                        <td class="text-gray">
+                            Surabaya
+                        </td>
+
+                        <td class="text-gray">
+                            081234567890
+                        </td>
+
+                        <td>
+                            <div class="action-icons">
+                                <a href="adminMemberEdit.html" title="Edit" style="text-decoration: none;">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="1" title="Delete"
+                                    style="text-decoration: none;">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-2">
+                        <td class="font-medium text-gray">
+                            MEM002
+                        </td>
+
+                        <td class="font-medium">
+                            Amanda Wijaya
+                        </td>
+
+                        <td class="text-gray">
+                            5025231002
+                        </td>
+
+                        <td class="text-gray">
+                            Jakarta
+                        </td>
+
+                        <td class="text-gray">
+                            081234567891
+                        </td>
+
+                        <td>
+                            <div class="action-icons">
+                                <a href="adminMemberEdit.html" title="Edit" style="text-decoration: none;">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="2" title="Delete"
+                                    style="text-decoration: none;">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-3">
+                        <td class="font-medium text-gray">
+                            MEM003
+                        </td>
+
+                        <td class="font-medium">
+                            Kevin Tan
+                        </td>
+
+                        <td class="text-gray">
+                            5025231003
+                        </td>
+
+                        <td class="text-gray">
+                            Bandung
+                        </td>
+
+                        <td class="text-gray">
+                            081234567892
+                        </td>
+
+                        <td>
+                            <div class="action-icons">
+                                <a href="adminMemberEdit.html" title="Edit" style="text-decoration: none;">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="3" title="Delete"
+                                    style="text-decoration: none;">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-4">
+                        <td class="font-medium text-gray">
+                            MEM004
+                        </td>
+
+                        <td class="font-medium">
+                            Catherine Lim
+                        </td>
+
+                        <td class="text-gray">
+                            5025231004
+                        </td>
+
+                        <td class="text-gray">
+                            Malang
+                        </td>
+
+                        <td class="text-gray">
+                            081234567893
+                        </td>
+
+                        <td>
+                            <div class="action-icons">
+                                <a href="adminMemberEdit.html" title="Edit" style="text-decoration: none;">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="4" title="Delete"
+                                    style="text-decoration: none;">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-5">
+                        <td class="font-medium text-gray">
+                            MEM005
+                        </td>
+
+                        <td class="font-medium">
+                            Jonathan Lee
+                        </td>
+
+                        <td class="text-gray">
+                            5025231005
+                        </td>
+
+                        <td class="text-gray">
+                            Yogyakarta
+                        </td>
+
+                        <td class="text-gray">
+                            081234567894
+                        </td>
+
+                        <td>
+                            <div class="action-icons">
+                                <a href="adminMemberEdit.html" title="Edit" style="text-decoration: none;">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="5" title="Delete"
+                                    style="text-decoration: none;">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+    <script>
+        $(document).ready(function () {
+
+            $('.delete-btn').on('click', function () {
+
+                var memberId = $(this).data('id');
+                var rowElement = $('#row-' + memberId);
+
+                if (confirm('Are you sure you want to delete this member?')) {
+
+                    rowElement.fadeOut(400, function () {
+                        $(this).remove();
+                    });
+
+                }
+
+            });
+
+        });
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Management - Knowledge Journey</title>
+
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/adminJS.js"></script>
+
+</head>
+
+<body>
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container">
+
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Book Management</h1>
+                <p class="page-subtitle">
+                    Manage library books and inventory
+                </p>
+            </div>
+
+            <a href="adminBookAdd.html" style="text-decoration: none;">
+                <button class="btn-primary">
+                    <i class="fa-solid fa-plus"></i>
+                    Add New Book
+                </button>
+            </a>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Cover</th>
+                        <th>Title</th>
+                        <th>ISBN</th>
+                        <th>Author</th>
+                        <th>Publisher</th>
+                        <th>Year</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr id="row-1">
+                        <td>
+                            <img src="https://m.media-amazon.com/images/I/81BE7eeKzAL.jpg" alt="Atomic Habits"
+                                class="w-[60px] h-[80px] object-cover rounded">
+                        </td>
+
+                        <td class="font-medium">
+                            Atomic Habits
+                        </td>
+
+                        <td class="text-gray">
+                            9780735211292
+                        </td>
+
+                        <td class="text-gray">
+                            James Clear
+                        </td>
+
+                        <td class="text-gray">
+                            Avery
+                        </td>
+
+                        <td class="text-gray">
+                            2018
+                        </td>
+
+                        <td>
+                            <span class="pill pill-category">
+                                Pendidikan
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Available
+                            </span>
+                        </td>
+
+                        <td class="font-medium text-center">
+                            <div class="action-icons">
+
+                                <a href="adminBookEdit.html">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="1">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-2">
+                        <td>
+                            <img src="https://m.media-amazon.com/images/I/71aFt4+OTOL.jpg" alt="Clean Code"
+                                class="w-[60px] h-[80px] object-cover rounded">
+                        </td>
+
+                        <td class="font-medium">
+                            Clean Code
+                        </td>
+
+                        <td class="text-gray">
+                            9780132350884
+                        </td>
+
+                        <td class="text-gray">
+                            Robert C. Martin
+                        </td>
+
+                        <td class="text-gray">
+                            Prentice Hall
+                        </td>
+
+                        <td class="text-gray">
+                            2008
+                        </td>
+
+                        <td>
+                            <span class="pill pill-category">
+                                Teknologi
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Available
+                            </span>
+                        </td>
+
+                        <td class="font-medium text-center">
+                            <div class="action-icons">
+
+                                <a href="adminBookEdit.html">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="2">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-3">
+                        <td>
+                            <img src="https://m.media-amazon.com/images/I/91bYsX41DVL.jpg" alt="Harry Potter"
+                                class="w-[60px] h-[80px] object-cover rounded">
+                        </td>
+
+                        <td class="font-medium">
+                            Harry Potter and the Philosopher's Stone
+                        </td>
+
+                        <td class="text-gray">
+                            9780747532743
+                        </td>
+
+                        <td class="text-gray">
+                            J.K. Rowling
+                        </td>
+
+                        <td class="text-gray">
+                            Bloomsbury
+                        </td>
+
+                        <td class="text-gray">
+                            1997
+                        </td>
+
+                        <td>
+                            <span class="pill pill-category">
+                                Novel
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="pill pill-danger">
+                                Unavailable
+                            </span>
+                        </td>
+
+                        <td class="font-medium text-center">
+                            <div class="action-icons">
+
+                                <a href="adminBookEdit.html">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="3">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-4">
+                        <td>
+                            <img src="https://m.media-amazon.com/images/I/81-QB7nDh4L.jpg" alt="Sapiens"
+                                class="w-[60px] h-[80px] object-cover rounded">
+                        </td>
+
+                        <td class="font-medium">
+                            Sapiens
+                        </td>
+
+                        <td class="text-gray">
+                            9780062316097
+                        </td>
+
+                        <td class="text-gray">
+                            Yuval Noah Harari
+                        </td>
+
+                        <td class="text-gray">
+                            Harper
+                        </td>
+
+                        <td class="text-gray">
+                            2015
+                        </td>
+
+                        <td>
+                            <span class="pill pill-category">
+                                Sejarah
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Available
+                            </span>
+                        </td>
+
+                        <td class="font-medium text-center">
+                            <div class="action-icons">
+
+                                <a href="adminBookEdit.html">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="4">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr id="row-5">
+                        <td>
+                            <img src="https://m.media-amazon.com/images/I/81WcnNQ-TBL.jpg" alt="The Science Book"
+                                class="w-[60px] h-[80px] object-cover rounded">
+                        </td>
+
+                        <td class="font-medium">
+                            The Science Book
+                        </td>
+
+                        <td class="text-gray">
+                            9781465478900
+                        </td>
+
+                        <td class="text-gray">
+                            DK
+                        </td>
+
+                        <td class="text-gray">
+                            DK Publishing
+                        </td>
+
+                        <td class="text-gray">
+                            2019
+                        </td>
+
+                        <td>
+                            <span class="pill pill-category">
+                                Sains
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Available
+                            </span>
+                        </td>
+
+                        <td class="font-medium text-center">
+                            <div class="action-icons">
+
+                                <a href="adminBookEdit.html">
+                                    <i class="fa-regular fa-pen-to-square text-green"></i>
+                                </a>
+
+                                <a href="javascript:void(0);" class="delete-btn" data-id="5">
+                                    <i class="fa-regular fa-trash-can text-red"></i>
+                                </a>
+
+                            </div>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+</body>
+
+</html>

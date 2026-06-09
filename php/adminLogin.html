@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Knowledge Journey</title>
+
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="../css/loginRegister.css">
+    
+
+</head>
+
+<body>
+
+    
+    <div id="adminNavBarPosition"></div>
+
+    <div class="flex">
+
+        <div
+            class="hidden md:block bg-[radial-gradient(circle_at_50%_50%,#6d9b79_0%,#679573_35%,#578663_100%)] w-[50%] min-h-screen p-20">
+
+            <div class="flex text-white text-[30px] items-center gap-[20px]">
+                <img src="Logo.png" alt="logo" class="logo">
+
+                <p>
+                    <b>Knowledge Journey</b>
+                </p>
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div class="text-white">
+
+                <p class="text-[60px]">
+                    <b>Welcome to Our Academic Library</b>
+                </p>
+
+                <br>
+
+                <p class="text-[20px]">
+                    Explore thousands of books, manage your borrowings, and embark on your knowledge journey with ease.
+                </p>
+
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div class="flex h-100% justify-between">
+
+                <div class="approvalCard">
+                    <p class="approvalCard-number">
+                        <b>1248</b>
+                    </p>
+
+                    <p class="approvalCard-text">
+                        Book Available
+                    </p>
+                </div>
+
+                <div class="approvalCard">
+                    <p class="approvalCard-number">
+                        <b>542</b>
+                    </p>
+
+                    <p class="approvalCard-text">
+                        Active Members
+                    </p>
+                </div>
+
+                <div class="approvalCard">
+                    <p class="approvalCard-number">
+                        <b>99%</b>
+                    </p>
+
+                    <p class="approvalCard-text">
+                        Satisfaction Rate
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div
+            class="w-full md:w-[50%] pt-10 pb-10 px-6 md:pl-20 md:pr-20 flex flex-col gap-12 md:gap-20 max-w-[700px] mx-auto">
+
+            <div>
+
+                <div class="flex md:hidden items-center gap-[12px] mb-[20px]">
+
+                    <img src="Logo.png" alt="logo" class="w-[50px] h-[50px] rounded-full">
+
+                    <p class="text-[22px] font-bold text-[#3e5f44]">
+                        Knowledge Journey
+                    </p>
+
+                </div>
+
+                <p class="text-[32px] md:text-[40px]">
+                    <b>Welcome Back</b>
+                </p>
+
+                <p>
+                    Sign in to continue your knowledge journey
+                </p>
+
+            </div>
+
+            <form>
+
+                <div>
+
+                    <label>
+                        Staff Name
+                    </label>
+
+                    <input type="text" placeholder="👤 Enter your staff name" autocomplete="off" value="John Anderson">
+
+                </div>
+
+                <br>
+
+                <div>
+
+                    <label>
+                        Phone Number
+                    </label>
+
+                    <input type="text" placeholder="📱 Enter your phone number" autocomplete="off" value="081234567890">
+
+                </div>
+
+                <br>
+                <a href="adminDashboard.html">
+                    <button type="button" onclick="alert('Login Successful')" class="w-full bg-[#3E5F44] text-white py-3 rounded-xl">
+                        Login
+                    </button>
+                </a>
+                
+
+            </form>
+
+        </div>
+
+    </div>
+    
+
+</body>
+
+</html>

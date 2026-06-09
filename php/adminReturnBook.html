@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return Book - Knowledge Journey</title>
+
+
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/adminJS.js"></script>
+
+
+</head>
+
+<body>
+
+
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container max-w-[900px] mx-auto">
+
+        <div class="page-header mb-[30px]">
+            <div>
+                <h1 class="page-title">Return Book</h1>
+                <p class="page-subtitle">
+                    Process returned books and calculate fines
+                </p>
+            </div>
+        </div>
+
+        <div class="bg-white p-[30px] rounded-[20px] shadow-md">
+
+            <form>
+
+                <label class="block mb-[10px] font-semibold text-[15px]">
+                    Borrowing ID
+                </label>
+
+                <input type="number" value="12" placeholder="Enter Borrowing ID"
+                    class="w-full border border-gray-300 rounded-[12px] p-[14px]">
+
+                <button type="button" class="mt-[20px] bg-[#3E5F44] text-white px-[24px] py-[12px] rounded-[12px]">
+                    Search
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="bg-white p-[30px] rounded-[20px] shadow-md mt-[30px]">
+
+            <h2 class="text-[22px] font-bold mb-[25px]">
+                Return Information
+            </h2>
+
+            <form>
+
+                <div class="mb-[20px]">
+
+                    <label class="font-medium block mb-[8px]">
+                        Member Name
+                    </label>
+
+                    <input value="Budi Santoso" readonly class="w-full border rounded-[12px] p-[14px] bg-gray-100">
+
+                </div>
+
+                <div class="mb-[20px]">
+
+                    <label class="font-medium block mb-[8px]">
+                        Book Title
+                    </label>
+
+                    <input value="Clean Code" readonly class="w-full border rounded-[12px] p-[14px] bg-gray-100">
+
+                </div>
+
+                <div class="mb-[20px]">
+
+                    <label class="font-medium block mb-[8px]">
+                        Due Date
+                    </label>
+
+                    <input value="2025-05-01" readonly class="w-full border rounded-[12px] p-[14px] bg-gray-100">
+
+                </div>
+
+                <div class="mb-[20px]">
+
+                    <label class="font-medium block mb-[8px]">
+                        Late Days
+                    </label>
+
+                    <input value="5" readonly class="w-full border rounded-[12px] p-[14px] bg-gray-100">
+
+                </div>
+
+                <div class="mb-[20px]">
+
+                    <label class="font-medium block mb-[8px]">
+                        Fine
+                    </label>
+
+                    <input value="Rp 25.000" readonly
+                        class="w-full border rounded-[12px] p-[14px] bg-gray-100 text-red-600 font-semibold">
+
+                </div>
+
+                <div class="mb-[25px]">
+
+                    <label class="font-medium block mb-[8px]">
+                        Payment Method
+                    </label>
+
+                    <select class="w-full border rounded-[12px] p-[14px]">
+                        <option>Choose Method</option>
+                        <option>Cash</option>
+                        <option>Transfer</option>
+                        <option>QRIS</option>
+                    </select>
+
+                </div>
+
+                <button type="button" onclick="alert('Book returned successfully!')"
+                    class="bg-[#3E5F44] text-white px-[30px] py-[14px] rounded-[12px]">
+                    Complete Return
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+</body>
+
+</html>

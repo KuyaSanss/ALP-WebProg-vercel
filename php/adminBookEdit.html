@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Book - Knowledge Journey</title>
+
+
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../js/adminJS.js"></script>
+
+
+</head>
+
+<body>
+
+
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container">
+
+        <div class="page-header" style="margin-bottom: 25px;">
+            <div>
+                <h1 class="page-title">
+                    Edit Book
+                </h1>
+
+                <p class="page-subtitle">
+                    Update book details and inventory status
+                </p>
+            </div>
+
+            <a href="adminBook.html" style="text-decoration: none;">
+                <button class="btn-secondary">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Books
+                </button>
+            </a>
+        </div>
+
+        <div class="form-container">
+
+            <form>
+
+                <input type="hidden" value="1">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label class="form-label" for="judul">
+                            Book Title
+                        </label>
+
+                        <input type="text" id="judul" class="form-control" value="Atomic Habits" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="isbn">
+                            ISBN
+                        </label>
+
+                        <input type="text" id="isbn" class="form-control" value="9780735211292" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="pengarang">
+                            Author
+                        </label>
+
+                        <input type="text" id="pengarang" class="form-control" value="James Clear" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="penerbit">
+                            Publisher
+                        </label>
+
+                        <input type="text" id="penerbit" class="form-control" value="Avery" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="tahun">
+                            Publication Year
+                        </label>
+
+                        <input type="number" id="tahun" class="form-control" value="2018" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="kategori">
+                            Category
+                        </label>
+
+                        <select id="kategori" class="form-control" required>
+                            <option>Novel</option>
+                            <option>Komik</option>
+                            <option selected>Pendidikan</option>
+                            <option>Teknologi</option>
+                            <option>Sains</option>
+                            <option>Sejarah</option>
+                            <option>Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="cover">
+                            Cover Image URL
+                        </label>
+
+                        <input type="text" id="cover" class="form-control"
+                            value="https://m.media-amazon.com/images/I/81BE7eeKzAL.jpg">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="status">
+                            Inventory Status
+                        </label>
+
+                        <select id="status" class="form-control" required>
+                            <option selected>
+                                Tersedia (Available)
+                            </option>
+
+                            <option>
+                                Dipinjam (Unavailable)
+                            </option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="mt-[25px]">
+
+                    <label class="form-label">
+                        Cover Preview
+                    </label>
+
+                    <div class="mt-[12px]">
+                        <img src="https://m.media-amazon.com/images/I/81BE7eeKzAL.jpg" alt="Atomic Habits"
+                            class="w-[180px] rounded-[12px] shadow-md">
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+
+                    <a href="adminBook.html" style="text-decoration: none;">
+                        <button type="button" class="btn-secondary">
+                            Cancel
+                        </button>
+                    </a>
+
+                    <button type="button" class="btn-primary" onclick="alert('Book updated successfully!')">
+                        <i class="fa-solid fa-save"></i>
+                        Save Changes
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+</body>
+
+</html>

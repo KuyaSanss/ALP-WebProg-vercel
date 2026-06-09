@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Knowledge Journey</title>
+
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/adminJS.js"></script>
+
+
+</head>
+
+<body>
+
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container">
+
+        <div class="page-header" style="margin-bottom: 25px;">
+            <div>
+                <h1 class="page-title">Admin Dashboard</h1>
+                <p class="page-subtitle">
+                    Manage your library operations efficiently
+                </p>
+            </div>
+        </div>
+
+        <div class="dashboard-metrics">
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <div class="metric-icon bg-green-light">
+                        <i class="fa-solid fa-book text-green-dark"></i>
+                    </div>
+                </div>
+
+                <h2 class="metric-value">1,248</h2>
+                <p class="metric-label">Total Books</p>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <div class="metric-icon bg-green-light">
+                        <i class="fa-regular fa-clock text-green-dark"></i>
+                    </div>
+                </div>
+
+                <h2 class="metric-value">186</h2>
+                <p class="metric-label">Active Borrowings</p>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <div class="metric-icon bg-red-light">
+                        <i class="fa-solid fa-circle-exclamation text-red-dark"></i>
+                    </div>
+                </div>
+
+                <h2 class="metric-value">23</h2>
+                <p class="metric-label">Late Returns</p>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <div class="metric-icon bg-green-light">
+                        <i class="fa-solid fa-user-group text-green-dark"></i>
+                    </div>
+                </div>
+
+                <h2 class="metric-value">542</h2>
+                <p class="metric-label">Total Members</p>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <div class="metric-icon bg-blue-light">
+                        <i class="fa-solid fa-user-tie text-blue-dark"></i>
+                    </div>
+                </div>
+
+                <h2 class="metric-value">12</h2>
+                <p class="metric-label">Staff Members</p>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <div class="metric-icon bg-orange-light">
+                        <i class="fa-solid fa-dollar-sign text-orange-dark"></i>
+                    </div>
+                </div>
+
+                <h2 class="metric-value">Rp 275.000</h2>
+                <p class="metric-label">Unpaid Fines</p>
+            </div>
+
+        </div>
+
+        <div class="dashboard-grid">
+
+            <div class="recent-activities">
+
+                <h3 class="section-title">
+                    Recent Activities
+                </h3>
+
+                <div class="activity-list">
+
+                    <div class="activity-item">
+                        <div class="activity-icon bg-green-light text-green-dark">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <div class="activity-details">
+                            <h4>Budi Santoso</h4>
+                            <p>Borrowed: Atomic Habits</p>
+                        </div>
+
+                        <div class="activity-time">
+                            08 Jun 2026
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon bg-green-light text-green-dark">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <div class="activity-details">
+                            <h4>Amanda Wijaya</h4>
+                            <p>Borrowed: Harry Potter</p>
+                        </div>
+
+                        <div class="activity-time">
+                            07 Jun 2026
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon bg-green-light text-green-dark">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <div class="activity-details">
+                            <h4>Kevin Tan</h4>
+                            <p>Borrowed: Clean Code</p>
+                        </div>
+
+                        <div class="activity-time">
+                            06 Jun 2026
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon bg-green-light text-green-dark">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <div class="activity-details">
+                            <h4>Catherine Lim</h4>
+                            <p>Borrowed: Sapiens</p>
+                        </div>
+
+                        <div class="activity-time">
+                            05 Jun 2026
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="dashboard-sidebar">
+
+                <div class="quick-actions">
+
+                    <h3 class="section-title">
+                        Quick Actions
+                    </h3>
+
+                    <a href="adminBook.html" class="action-btn btn-dark-green">
+                        <i class="fa-solid fa-book"></i>
+                        Add New Book
+                    </a>
+
+                    <a href="adminMember.html" class="action-btn btn-mid-green">
+                        <i class="fa-solid fa-user-group"></i>
+                        Register Member
+                    </a>
+
+                    <a href="adminPengembalian.html" class="action-btn btn-light-green">
+                        <i class="fa-regular fa-clock"></i>
+                        Process Return
+                    </a>
+
+                    <a href="#" class="action-btn btn-blue">
+                        <i class="fa-solid fa-chart-line"></i>
+                        View Reports
+                    </a>
+
+                </div>
+
+                <div class="system-health">
+
+                    <h3 class="section-title text-white">
+                        System Health
+                    </h3>
+
+                    <div class="health-item">
+                        <span>Database</span>
+                        <span class="status-pill online">Online</span>
+                    </div>
+
+                    <div class="health-item">
+                        <span>Backup</span>
+                        <span class="status-pill active">Active</span>
+                    </div>
+
+                    <div class="health-item">
+                        <span>Last Sync</span>
+                        <span class="sync-time">Just now</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+    ```
+
+</body>
+
+</html>

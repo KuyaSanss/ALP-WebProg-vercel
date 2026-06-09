@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Member - Knowledge Journey</title>
+
+
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/adminJS.js"></script>
+
+
+</head>
+
+<body>
+
+
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container">
+
+        <div class="page-header" style="margin-bottom: 25px;">
+            <div>
+                <h1 class="page-title">Add New Member</h1>
+                <p class="page-subtitle">
+                    Register a new student to the library system
+                </p>
+            </div>
+
+            <a href="adminMember.html" style="text-decoration: none;">
+                <button class="btn-secondary">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Members
+                </button>
+            </a>
+        </div>
+
+        <div class="form-container">
+
+            <form>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label class="form-label" for="nama">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="nama" class="form-control" placeholder="Enter member's full name"
+                            value="Budi Santoso" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="nim">
+                            Student ID (NIM)
+                        </label>
+
+                        <input type="text" id="nim" class="form-control" placeholder="Enter student ID"
+                            value="5025231001" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="phone">
+                            Phone Number
+                        </label>
+
+                        <input type="text" id="phone" class="form-control" placeholder="e.g. 08123456789"
+                            value="081234567890" required>
+                    </div>
+
+                </div>
+
+                <div class="form-group" style="margin-top: 20px;">
+
+                    <label class="form-label" for="alamat">
+                        Home Address
+                    </label>
+
+                    <textarea id="alamat" class="form-control" placeholder="Enter complete address"
+                        required>Jl. Raya Darmo No. 123, Surabaya, Jawa Timur</textarea>
+
+                </div>
+
+                <div class="form-actions">
+
+                    <a href="adminMember.html" style="text-decoration: none;">
+                        <button type="button" class="btn-secondary">
+                            Cancel
+                        </button>
+                    </a>
+
+                    <button type="button" class="btn-primary" onclick="alert('Member saved successfully!')">
+                        <i class="fa-solid fa-save"></i>
+                        Save Member
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+</body>
+
+</html>

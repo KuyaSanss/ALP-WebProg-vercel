@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrowing Management - Knowledge Journey</title>
+
+
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/adminJS.js"></script>
+
+
+</head>
+
+<body>
+
+
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container">
+
+        <div class="page-header" style="margin-bottom: 20px;">
+            <div>
+                <h1 class="page-title">Borrowing Management</h1>
+                <p class="page-subtitle">
+                    Track and manage all book borrowings
+                </p>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <span class="filter-label">Filter:</span>
+
+            <a href="#" class="btn-filter active">
+                All
+            </a>
+
+            <a href="#" class="btn-filter">
+                Active
+            </a>
+
+            <a href="#" class="btn-filter">
+                Late
+            </a>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Borrowing ID</th>
+                        <th>Member Name</th>
+                        <th>Book Title</th>
+                        <th>Borrow Date</th>
+                        <th>Due Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            BRW001
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Budi Santoso
+                            </span>
+                        </td>
+
+                        <td>
+                            <i class="fa-solid fa-book table-icon" style="opacity: 0.5;"></i>
+                            <span class="text-gray">
+                                Clean Code
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            2025-05-01
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            2025-05-08
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Active
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            BRW002
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Andi Wijaya
+                            </span>
+                        </td>
+
+                        <td>
+                            <i class="fa-solid fa-book table-icon" style="opacity: 0.5;"></i>
+                            <span class="text-gray">
+                                Introduction to Algorithms
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            2025-04-15
+                        </td>
+
+                        <td class="text-red-date font-medium">
+                            <i class="fa-regular fa-calendar table-icon text-red-date"></i>
+                            2025-04-22
+                        </td>
+
+                        <td>
+                            <span class="pill pill-danger">
+                                Late
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            BRW003
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Citra Maharani
+                            </span>
+                        </td>
+
+                        <td>
+                            <i class="fa-solid fa-book table-icon" style="opacity: 0.5;"></i>
+                            <span class="text-gray">
+                                Atomic Habits
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            2025-05-10
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            2025-05-17
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Active
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            BRW004
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Dewa Pratama
+                            </span>
+                        </td>
+
+                        <td>
+                            <i class="fa-solid fa-book table-icon" style="opacity: 0.5;"></i>
+                            <span class="text-gray">
+                                Sapiens
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            2025-04-01
+                        </td>
+
+                        <td class="text-red-date font-medium">
+                            <i class="fa-regular fa-calendar table-icon text-red-date"></i>
+                            2025-04-08
+                        </td>
+
+                        <td>
+                            <span class="pill pill-danger">
+                                Late
+                            </span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+
+</body>
+
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fines Management - Knowledge Journey</title>
+
+    
+    <link rel="stylesheet" href="../css/book.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/adminJS.js"></script>
+    
+
+</head>
+
+<body>
+
+    
+    <div id="adminNavBarPosition"></div>
+
+    <main class="main-container">
+
+        <div class="page-header" style="margin-bottom: 25px;">
+            <div>
+                <h1 class="page-title">Fines Management</h1>
+                <p class="page-subtitle">
+                    Track and manage all library fines
+                </p>
+            </div>
+        </div>
+
+        <div class="summary-cards">
+
+            <div class="summary-card">
+                <div class="card-icon icon-blue">
+                    <i class="fa-solid fa-rupiah-sign"></i>
+                </div>
+
+                <div class="card-info">
+                    <p class="card-title">Total Fines</p>
+                    <h3 class="card-amount">
+                        Rp 425.000
+                    </h3>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Fine ID</th>
+                        <th>Member Name</th>
+                        <th>Amount</th>
+                        <th>Late Days</th>
+                        <th>Status</th>
+                        <th>Payment Method</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            FIN001
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Budi Santoso
+                            </span>
+                        </td>
+
+                        <td class="font-medium">
+                            <span class="text-gray" style="margin-right:4px;">
+                                Rp
+                            </span>
+                            25.000
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            5 days
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Paid
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-solid fa-money-bill table-icon"></i>
+                            Cash
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            FIN002
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Amanda Wijaya
+                            </span>
+                        </td>
+
+                        <td class="font-medium">
+                            <span class="text-gray" style="margin-right:4px;">
+                                Rp
+                            </span>
+                            50.000
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            10 days
+                        </td>
+
+                        <td>
+                            <span class="pill pill-danger">
+                                Unpaid
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            -
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            FIN003
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Kevin Tan
+                            </span>
+                        </td>
+
+                        <td class="font-medium">
+                            <span class="text-gray" style="margin-right:4px;">
+                                Rp
+                            </span>
+                            75.000
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            15 days
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Paid
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-solid fa-building-columns table-icon"></i>
+                            Transfer
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            FIN004
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Catherine Lim
+                            </span>
+                        </td>
+
+                        <td class="font-medium">
+                            <span class="text-gray" style="margin-right:4px;">
+                                Rp
+                            </span>
+                            100.000
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            20 days
+                        </td>
+
+                        <td>
+                            <span class="pill pill-danger">
+                                Unpaid
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            -
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="font-medium text-gray">
+                            FIN005
+                        </td>
+
+                        <td>
+                            <i class="fa-regular fa-user table-icon"></i>
+                            <span class="font-medium">
+                                Jonathan Lee
+                            </span>
+                        </td>
+
+                        <td class="font-medium">
+                            <span class="text-gray" style="margin-right:4px;">
+                                Rp
+                            </span>
+                            175.000
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-regular fa-calendar table-icon"></i>
+                            35 days
+                        </td>
+
+                        <td>
+                            <span class="pill pill-success">
+                                Paid
+                            </span>
+                        </td>
+
+                        <td class="text-gray">
+                            <i class="fa-solid fa-qrcode table-icon"></i>
+                            QRIS
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+    
+
+</body>
+
+</html>

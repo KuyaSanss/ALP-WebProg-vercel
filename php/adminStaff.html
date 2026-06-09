@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Management - Knowledge Journey</title>
+
+
+<link rel="stylesheet" href="../css/book.css">
+<link rel="stylesheet" href="../css/global.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="../js/adminJS.js"></script>
+
+
+</head>
+<body>
+
+
+<div id="adminNavBarPosition"></div>
+
+<main class="main-container">
+
+    <div class="page-header">
+        <div>
+            <h1 class="page-title">Staff Management</h1>
+            <p class="page-subtitle">
+                Manage library staff members and their roles
+            </p>
+        </div>
+
+        <a href="adminStaffAdd.html" style="text-decoration: none;">
+            <button class="btn-primary">
+                <i class="fa-solid fa-plus"></i>
+                Add New Staff
+            </button>
+        </a>
+    </div>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Staff ID</th>
+                    <th>Name</th>
+                    <th>Position</th>
+                    <th>Phone</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="text-gray">
+                        STF001
+                    </td>
+
+                    <td class="font-medium">
+                        John Anderson
+                    </td>
+
+                    <td>
+                        <span class="pill pill-blue">
+                            Librarian
+                        </span>
+                    </td>
+
+                    <td class="text-gray">
+                        081234567890
+                    </td>
+
+                    <td>
+                        <div class="action-icons">
+
+                            <a href="adminStaffEdit.html" title="Edit" style="text-decoration: none;">
+                                <i class="fa-regular fa-pen-to-square text-green"></i>
+                            </a>
+
+                            <a href="#" title="Delete" style="text-decoration: none;" onclick="return confirm('Are you sure you want to delete this staff member?')">
+                                <i class="fa-regular fa-trash-can text-red"></i>
+                            </a>
+
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="text-gray">
+                        STF002
+                    </td>
+
+                    <td class="font-medium">
+                        Sarah Williams
+                    </td>
+
+                    <td>
+                        <span class="pill pill-blue">
+                            Assistant Librarian
+                        </span>
+                    </td>
+
+                    <td class="text-gray">
+                        082345678901
+                    </td>
+
+                    <td>
+                        <div class="action-icons">
+
+                            <a href="adminStaffEdit.html" title="Edit" style="text-decoration: none;">
+                                <i class="fa-regular fa-pen-to-square text-green"></i>
+                            </a>
+
+                            <a href="#" title="Delete" style="text-decoration: none;" onclick="return confirm('Are you sure you want to delete this staff member?')">
+                                <i class="fa-regular fa-trash-can text-red"></i>
+                            </a>
+
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="text-gray">
+                        STF003
+                    </td>
+
+                    <td class="font-medium">
+                        Michael Johnson
+                    </td>
+
+                    <td>
+                        <span class="pill pill-blue">
+                            Administrator
+                        </span>
+                    </td>
+
+                    <td class="text-gray">
+                        083456789012
+                    </td>
+
+                    <td>
+                        <div class="action-icons">
+
+                            <a href="adminStaffEdit.html" title="Edit" style="text-decoration: none;">
+                                <i class="fa-regular fa-pen-to-square text-green"></i>
+                            </a>
+
+                            <a href="#" title="Delete" style="text-decoration: none;" onclick="return confirm('Are you sure you want to delete this staff member?')">
+                                <i class="fa-regular fa-trash-can text-red"></i>
+                            </a>
+
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="text-gray">
+                        STF004
+                    </td>
+
+                    <td class="font-medium">
+                        Emily Davis
+                    </td>
+
+                    <td>
+                        <span class="pill pill-blue">
+                            Library Manager
+                        </span>
+                    </td>
+
+                    <td class="text-gray">
+                        084567890123
+                    </td>
+
+                    <td>
+                        <div class="action-icons">
+
+                            <a href="adminStaffEdit.html" title="Edit" style="text-decoration: none;">
+                                <i class="fa-regular fa-pen-to-square text-green"></i>
+                            </a>
+
+                            <a href="#" title="Delete" style="text-decoration: none;" onclick="return confirm('Are you sure you want to delete this staff member?')">
+                                <i class="fa-regular fa-trash-can text-red"></i>
+                            </a>
+
+                        </div>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+
+</body>
+</html>
